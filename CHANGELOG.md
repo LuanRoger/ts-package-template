@@ -1,3 +1,24 @@
+## [1.2.0] - 2026-12-25
+
+### 🚀 Features
+
+- Typecheck with tsrs
+
+### 🐛 Bug Fixes
+
+- Changelog generation config file
+
+### 🎨 Styling
+
+- Run Biome
+
+### ⚙️ Miscellaneous Tasks
+
+- Update CHANGELOG
+- Update deps
+- Update deps
+- Add minimumReleaseAgeExclude in workspace
+- Update deps
 ## [1.1.0] - 2026-06-14
 
 ### 🚀 Features
