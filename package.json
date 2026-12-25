@@ -35,7 +35,7 @@
   ],
   "scripts": {
     "build": "tsc && tsdown",
-    "changelog": "git-cliff --config ./scripts/git-cliff.toml --output CHANGELOG.md",
+    "changelog": "git-cliff --config ./cliff.toml --output CHANGELOG.md",
     "check": "ultracite check",
     "dev": "tsdown --watch ./src",
     "fix": "ultracite fix",
