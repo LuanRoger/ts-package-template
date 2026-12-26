@@ -30,6 +30,7 @@
   "include": [
     "*.json",
     "./src/**/*",
+    "./test/**/*",
     "./tests/**/*",
     "./tsdown.config.ts",
     "./eslint.config.ts"

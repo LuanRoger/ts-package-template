@@ -37,6 +37,7 @@ A future proof TypeScript package template, using good alternative (kind of) too
 ## Tools
 
 - 📘 [TypeScript](https://www.typescriptlang.org/) - A typed superset of JavaScript that compiles to plain JavaScript.
+- 🔎 [tsrs](https://github.com/oxc-project/tsrs) - Checks TypeScript types using `tsconfig.json` without writing output files.
 - ⬇️ [Rolldown](https://rolldown.rs) with [tsdown](https://tsdown.dev/) - A modern JavaScript bundler that focuses on simplicity and ease of use. With `tsdown`, it provides seamless TypeScript integration.
 - 🌿 [Biome](https://biomejs.dev/) - An all-in-one code linter and formatter.
 - ⚡ [Vitest](https://vitest.dev/) - A blazing fast unit test framework.
@@ -77,22 +78,12 @@ A future proof TypeScript package template, using good alternative (kind of) too
 
 ## NPM Scripts
 
-Run with:
-
-```bash
-pnpm <script>
-```
-
-or
-
-```bash
-npm run <script>
-```
-
 - `dev` - Starts the bundler in watch mode over `./src`.
-- `build` - Bundles the package using Rolldown and outputs to the `./dist` folder.
-- `check` - Runs Biome to lint and format the code.
-- `check:write` - Runs Biome to automatically fix linting and formatting issues.
+- `typecheck` - Runs `tsrs --noEmit` on the source, tests, and configuration files included in `tsconfig.json`.
+- `build` - Runs `typecheck` first and only runs `bundle` if it succeeds.
+- `bundle` - Runs `tsdown` to write the ESM bundle and type declarations to `dist/`. This skips the separate type check.
+- `check` - Runs Ultracite to check linting and formatting.
+- `fix` - Applies automatic fixes with Ultracite.
 - `test` - Runs Vitest to execute the unit tests.
 - `test:watch` - Runs Vitest in watch mode for continuous testing during development.
 - `changelog` - Generates or updates the `CHANGELOG.md` file using `git-cliff`.
