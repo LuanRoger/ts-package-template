@@ -34,7 +34,8 @@
     "CHANGELOG.md"
   ],
   "scripts": {
-    "build": "tsc && tsdown",
+    "build": "pnpm run typecheck && pnpm run bundle",
+    "bundle": "tsdown",
     "changelog": "git-cliff --config ./cliff.toml --output CHANGELOG.md",
     "check": "ultracite check",
     "dev": "tsdown --watch ./src",
