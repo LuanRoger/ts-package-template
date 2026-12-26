@@ -78,8 +78,6 @@ A future proof TypeScript package template, using good alternative (kind of) too
 
 ## NPM Scripts
 
-On Windows and Linux, run `pnpm run <script>` or `npm run <script>` from the project root. The build requires pnpm even when started with npm.
-
 - `dev` - Starts the bundler in watch mode over `./src`.
 - `typecheck` - Runs `tsrs --noEmit` on the source, tests, and configuration files included in `tsconfig.json`.
 - `build` - Runs `typecheck` first and only runs `bundle` if it succeeds.
@@ -91,8 +89,6 @@ On Windows and Linux, run `pnpm run <script>` or `npm run <script>` from the pro
 - `changelog` - Generates or updates the `CHANGELOG.md` file using `git-cliff`.
 - `publish` - Publishes the package to NPM using `np`.
 - `publish:all` - Builds before publishing it to NPM.
-
-Use `pnpm run typecheck` for a quick check or `pnpm run build` for a complete build. On pull requests to `main`, CI runs `typecheck` and `bundle` as separate steps on Linux and Windows so you can see which step failed.
 
 ## How to use
 
