@@ -199,7 +199,7 @@ importers:
         version: 12.1.1(typescript@7.1.2)
       tsdown:
         specifier: ^0.23.12
-        version: 0.23.12(tsrs@7.1.0)(typescript@7.1.2)
+        version: 0.23.13(tsrs@7.1.0)(typescript@7.1.2)
       tsrs:
         specifier: ^7.1.0
         version: 7.1.0
@@ -2455,14 +2455,14 @@ packages:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
 
-  tsdown@0.23.12:
-    resolution: {integrity: sha512-WTzOcIIaQJtrJEgclNUz9pIzBrUZOtb5qjX+0cK+WibMETdwd5GybihvTJkWpqRwtRYB1E6vBs8jCCowKCMCIQ==}
+  tsdown@0.23.13:
+    resolution: {integrity: sha512-7xwZtXbEtvHYRJw72asmg1y3Z4Yv+4g6j6ASt4lfudkyHYOBAXno7AgXxVZZtDV1VP2AesKEKpBsi3UE3rUgrg==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
       '@arethetypeswrong/core': ^0.18.1
-      '@tsdown/css': 0.23.12
-      '@tsdown/exe': 0.23.12
+      '@tsdown/css': 0.23.13
+      '@tsdown/exe': 0.23.13
       '@vitejs/devtools': '*'
       publint: ^0.3.8
       tsx: '*'
@@ -4624,7 +4624,7 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  tsdown@0.23.12(tsrs@7.1.0)(typescript@7.1.2):
+  tsdown@0.23.13(tsrs@7.1.0)(typescript@7.1.2):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
